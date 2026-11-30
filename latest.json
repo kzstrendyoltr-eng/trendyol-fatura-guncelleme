@@ -1,7 +1,7 @@
 {
-  "surum": "1.5.0",
-  "notlar": "Sürüm yazısına tıklayarak güncelleme yapma özelliği eklendi.",
-  "dosya": "paketler/TrendyolFatura_1.5.0.zip",
-  "sha256": "370fe92c41f27c8309266f9ac3cddc7d64866f8c6a2030029f41dd2da6ba5fbd",
-  "imza": "4rQ0eu5uVw2GRPiRBIx4kWZY0dKQBEvFLK29mexsHBYqUGmk+mDK+6uoCZ88XgH8HYAdOfC86x4/hSAqJrt/AA=="
+  "surum": "1.5.1",
+  "notlar": "Trendyol 429 hatasına karşı: istekler yavaşlatıldı, 429 alan aşamalar sonradan yeniden deneniyor, program açılışında yalnızca son 7 gün yenileniyor.",
+  "dosya": "paketler/TrendyolFatura_1.5.1.zip",
+  "sha256": "87539574b383e215bc91cf65ca99ddb92fb6a521f17f780cc5aaef8704f742ff",
+  "imza": "/90EYEXVtMABNT8AipgMemiUzyWopRPrJjngaiB0FZLortsn9gbLDPKhFnqm9zjENiBslfcILhs0NOi4wK1XAw=="
 }
