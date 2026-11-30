@@ -1,7 +1,7 @@
 {
-  "surum": "1.5.3",
-  "notlar": "GİB ile eşitle: taslak listesi GİB'e 7 günlük parçalar hâlinde soruluyor (uzun aralıkta GİB boş dönüyordu). GİB beklenmedik yanıt verirse artık mesajı gösteriliyor.",
-  "dosya": "paketler/TrendyolFatura_1.5.3.zip",
-  "sha256": "63f423619163f47fc583a7572e84bc82e8fae4f10462bb58fe515f9df4148202",
-  "imza": "sb44mKi4fb+NnvqQNAtDTVi1mXywCzgGAGb6bMJdupl6TkDhFWlyGL5xSqw/H3SF7mJLM8ujHkrSq3RZn4LtAA=="
+  "surum": "1.6.0",
+  "notlar": "Taslaklar sayfasına 'GİB'de ara' eklendi: başlangıç/bitiş tarihi verip GİB'deki onaylanmamış taslakları doğrudan sorgulayın; alıcı adı veya belgedeki sipariş numarasıyla eşleşenleri tek tıkla panele ekleyin.",
+  "dosya": "paketler/TrendyolFatura_1.6.0.zip",
+  "sha256": "7505c29c28e78f4d9810415841bf24c7390d20d64c1f896146fd2c8c7cdd997b",
+  "imza": "i4zj7CaKd+EeccHaCSfIitokM+tEVEAAd4aAgEriCWk6cJFFPtdjMiUGKevJVZLVEFkiI7hkKa8c0dTeUI0bDw=="
 }
