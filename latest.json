@@ -1,7 +1,7 @@
 {
-  "surum": "1.5.1",
-  "notlar": "Trendyol 429 hatasına karşı: istekler yavaşlatıldı, 429 alan aşamalar sonradan yeniden deneniyor, program açılışında yalnızca son 7 gün yenileniyor.",
-  "dosya": "paketler/TrendyolFatura_1.5.1.zip",
-  "sha256": "87539574b383e215bc91cf65ca99ddb92fb6a521f17f780cc5aaef8704f742ff",
-  "imza": "/90EYEXVtMABNT8AipgMemiUzyWopRPrJjngaiB0FZLortsn9gbLDPKhFnqm9zjENiBslfcILhs0NOi4wK1XAw=="
+  "surum": "1.5.2",
+  "notlar": "Taslaklar: 'GİB ile eşitle' artık GİB'deki tüm taslakları okur. Eski pencereden ya da portaldan oluşturulan taslaklar, içindeki Trendyol sipariş numarasıyla eşleştirilip panele eklenir. GİB'de onaylı olanlar Yüklenecekler'e düşer.",
+  "dosya": "paketler/TrendyolFatura_1.5.2.zip",
+  "sha256": "ce11a25fb450d4c9a86f86e05e973da45521da8d6f221c24efa1a6b1fb74c8c5",
+  "imza": "zsdM0wc+ZDfEHggKzJTQFOCDOBiv4jWekSx5GiyMZ+sd9uTfl/6SZticExrQ74vLvCYNgjNac2YBEMJL1i+VBg=="
 }
