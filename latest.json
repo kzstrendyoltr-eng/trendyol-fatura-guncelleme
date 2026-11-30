@@ -1,7 +1,7 @@
 {
-  "surum": "1.6.0",
-  "notlar": "Taslaklar sayfasına 'GİB'de ara' eklendi: başlangıç/bitiş tarihi verip GİB'deki onaylanmamış taslakları doğrudan sorgulayın; alıcı adı veya belgedeki sipariş numarasıyla eşleşenleri tek tıkla panele ekleyin.",
-  "dosya": "paketler/TrendyolFatura_1.6.0.zip",
-  "sha256": "7505c29c28e78f4d9810415841bf24c7390d20d64c1f896146fd2c8c7cdd997b",
-  "imza": "i4zj7CaKd+EeccHaCSfIitokM+tEVEAAd4aAgEriCWk6cJFFPtdjMiUGKevJVZLVEFkiI7hkKa8c0dTeUI0bDw=="
+  "surum": "1.6.1",
+  "notlar": "GİB'de ara sonucunda onay bekleyen belgeleri seçip doğrudan SMS ile onaylayabilirsiniz (siparişle eşleşmeyenler dahil). Siparişle eşleştirme faturadaki alıcı adını da kullanıyor.",
+  "dosya": "paketler/TrendyolFatura_1.6.1.zip",
+  "sha256": "81fe277e728413fc84f32c7617223f807247fbe83d433d35e8f86213b22166f8",
+  "imza": "j5P9DTUlKhesGG7NBvomCWJXILOzl6V+AbK42ZgyjIP7Rznsp1tCIrP9n46HqqzGQTs7GJgt9rPiDeajzyDPBQ=="
 }
