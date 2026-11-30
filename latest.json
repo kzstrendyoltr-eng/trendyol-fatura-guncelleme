@@ -1,7 +1,7 @@
 {
-  "surum": "1.6.3",
-  "notlar": "SMS onay kodu kutusu: boşluklu/tireli kod kabul edilir, geçersiz kodda uyarı gösterilir; onay adımları kayıt penceresine yazılır.",
-  "dosya": "paketler/TrendyolFatura_1.6.3.zip",
-  "sha256": "47521573cdd48e32cb3579770a1dda12d0cd58b18460e0bebae325c79832db4e",
-  "imza": "bpfwpg9hmh2XC2PA1/xd+y4i/JPBO3jtySHOBglAF4X8RnbGGuzOIxW61eswHivzQe7vlWl8jWWsM+Lw6zhDBw=="
+  "surum": "1.6.4",
+  "notlar": "SMS şifresi harfli olabilir (ör. FEJKSL); sondaki B003 gibi sıra numarası yazılmasa da olur.",
+  "dosya": "paketler/TrendyolFatura_1.6.4.zip",
+  "sha256": "986e9539a341962ebd4b31323f4ac7bdb663c5bf1068d0e28c203f92a007f994",
+  "imza": "raXSWmwMHJj+qR7o3clKeqB7SwAOTRdCFHQ3hA1xtDB7Z5NYfCyH0TX5EQ+WWEgVoPThSV6ReMDyWCSTZLdmBw=="
 }
