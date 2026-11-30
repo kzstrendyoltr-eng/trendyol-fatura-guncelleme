@@ -1,7 +1,7 @@
 {
-  "surum": "1.6.1",
-  "notlar": "GİB'de ara sonucunda onay bekleyen belgeleri seçip doğrudan SMS ile onaylayabilirsiniz (siparişle eşleşmeyenler dahil). Siparişle eşleştirme faturadaki alıcı adını da kullanıyor.",
-  "dosya": "paketler/TrendyolFatura_1.6.1.zip",
-  "sha256": "81fe277e728413fc84f32c7617223f807247fbe83d433d35e8f86213b22166f8",
-  "imza": "j5P9DTUlKhesGG7NBvomCWJXILOzl6V+AbK42ZgyjIP7Rznsp1tCIrP9n46HqqzGQTs7GJgt9rPiDeajzyDPBQ=="
+  "surum": "1.6.2",
+  "notlar": "Trendyol'da zaten faturası olan siparişler artık 'Faturasız' değil 'Trendyol'a yüklendi' görünür. Program açılışında ve varsayılan dönemde yalnızca son 7 gün kullanılır.",
+  "dosya": "paketler/TrendyolFatura_1.6.2.zip",
+  "sha256": "c8152567a507041a06c41d62f039879bc6f6e358385b3c0718e67d4030b9bb11",
+  "imza": "AtpwqVTuZSIlDwJwE/quT/MqCm+2AH4xsmZbdISHcSWvVHUWtcDGc5HZ0P+u3d1eDC8nRGXKmp+AD9CVD4TpCA=="
 }
