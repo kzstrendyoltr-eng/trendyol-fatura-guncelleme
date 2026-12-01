@@ -1,7 +1,7 @@
 {
-  "surum": "1.7.0",
-  "notlar": "Eski masaüstü penceresi kaldırıldı; program doğrudan tarayıcıda açılır. Bilgilerim ve kayıtlar web sayfasında. Son sekme kapanınca program da kapanır; Çıkış düğmesi eklendi. ÖNEMLİ: Güncellemeden sonra program kendiliğinden açılmazsa masaüstü simgesinden açın.",
-  "dosya": "paketler/TrendyolFatura_1.7.0.zip",
-  "sha256": "e0e32f0268f8c74cd70577b71c500c22a62a0f78a082ce4ced405fc51fef94af",
-  "imza": "QJVzOlpyJ1LWXH8emnQL/4XlDKj2o0LRkTbeYtMQT3KGwzwmjBk+GPATNiyZhVcy3HMnMEfufq/tEdlMuufjDA=="
+  "surum": "1.8.0",
+  "notlar": "Taslaklar sayfasının adı Fatura oldu; onaylanıp Trendyol'a yüklenmeyen faturalar orada görünür. Yüklenecekler, GİB ile eşitle ve test portalı kaldırıldı (her işlem gerçek GİB'de yapılır). GİB'de sorgula paneldeki taslakların durumunu da günceller. Açıklama yazıları kaldırıldı.",
+  "dosya": "paketler/TrendyolFatura_1.8.0.zip",
+  "sha256": "76356a212ee4de0d4a0abe3b76f7c2917b84b765446a2c40dfd7f620f401a999",
+  "imza": "DG+kDP+GnI0vDIuH/UnVWjqD68qgG6BBo5YweDrE8uXE41nZAeJXvO35NzQovuSbRE445Z6K2jGJATn91axEBw=="
 }
