@@ -1,7 +1,7 @@
 {
-  "surum": "1.8.1",
-  "notlar": "Hazırlık sürümü: kâr-zarar ve alışlar bölümleri için güncelleme sistemi yenilendi. Görünen bir değişiklik yoktur. Sonraki sürümleri alabilmek için bu sürümü kurun.",
-  "dosya": "paketler/TrendyolFatura_1.8.1.zip",
-  "sha256": "ac4540c61507c87290bc8fb712a97b8e4918ccdff546b1cac51549cbd1ea5daf",
-  "imza": "Mqs3TDQ2p+GqvBqPOyf17Er+KvrBuXJMtcsFZAKfqRbK9dERWZaDWp6eIDGg02YmyvrxO/qhaT2cowGrzU7bAQ=="
+  "surum": "1.8.2",
+  "notlar": "Düzeltme: GİB listesinde bulunamayan taslak artık silindi sayılmaz; sipariş yanlışlıkla yeniden faturasız olmaz. Yeni: Kâr-Zarar sayfası 01.12.2026'dan itibaren satış, iade ve adetleri gösterir. Maliyet ve Trendyol kesintileri henüz olmadığı için kâr hesaplanmaz.",
+  "dosya": "paketler/TrendyolFatura_1.8.2.zip",
+  "sha256": "a9e5003ede8139a4ccb237cffea9388ebe980f38ad1e55877a5d863309ce0d85",
+  "imza": "2FcsKMoFfJFzwH3pP2SGnWIpDIW34KOjD0CUQiqcGu9dbWNqsaeLELCo8Mq3706PeyPtfQQpabif5tJJK2/RCg=="
 }
