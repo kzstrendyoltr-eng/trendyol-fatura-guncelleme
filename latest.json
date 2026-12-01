@@ -1,7 +1,7 @@
 {
-  "surum": "1.6.4",
-  "notlar": "SMS şifresi harfli olabilir (ör. FEJKSL); sondaki B003 gibi sıra numarası yazılmasa da olur.",
-  "dosya": "paketler/TrendyolFatura_1.6.4.zip",
-  "sha256": "986e9539a341962ebd4b31323f4ac7bdb663c5bf1068d0e28c203f92a007f994",
-  "imza": "raXSWmwMHJj+qR7o3clKeqB7SwAOTRdCFHQ3hA1xtDB7Z5NYfCyH0TX5EQ+WWEgVoPThSV6ReMDyWCSTZLdmBw=="
+  "surum": "1.7.0",
+  "notlar": "Eski masaüstü penceresi kaldırıldı; program doğrudan tarayıcıda açılır. Bilgilerim ve kayıtlar web sayfasında. Son sekme kapanınca program da kapanır; Çıkış düğmesi eklendi. ÖNEMLİ: Güncellemeden sonra program kendiliğinden açılmazsa masaüstü simgesinden açın.",
+  "dosya": "paketler/TrendyolFatura_1.7.0.zip",
+  "sha256": "e0e32f0268f8c74cd70577b71c500c22a62a0f78a082ce4ced405fc51fef94af",
+  "imza": "QJVzOlpyJ1LWXH8emnQL/4XlDKj2o0LRkTbeYtMQT3KGwzwmjBk+GPATNiyZhVcy3HMnMEfufq/tEdlMuufjDA=="
 }
