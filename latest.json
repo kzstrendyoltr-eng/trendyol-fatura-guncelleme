@@ -1,7 +1,7 @@
 {
-  "surum": "1.8.0",
-  "notlar": "Taslaklar sayfasının adı Fatura oldu; onaylanıp Trendyol'a yüklenmeyen faturalar orada görünür. Yüklenecekler, GİB ile eşitle ve test portalı kaldırıldı (her işlem gerçek GİB'de yapılır). GİB'de sorgula paneldeki taslakların durumunu da günceller. Açıklama yazıları kaldırıldı.",
-  "dosya": "paketler/TrendyolFatura_1.8.0.zip",
-  "sha256": "76356a212ee4de0d4a0abe3b76f7c2917b84b765446a2c40dfd7f620f401a999",
-  "imza": "DG+kDP+GnI0vDIuH/UnVWjqD68qgG6BBo5YweDrE8uXE41nZAeJXvO35NzQovuSbRE445Z6K2jGJATn91axEBw=="
+  "surum": "1.8.1",
+  "notlar": "Hazırlık sürümü: kâr-zarar ve alışlar bölümleri için güncelleme sistemi yenilendi. Görünen bir değişiklik yoktur. Sonraki sürümleri alabilmek için bu sürümü kurun.",
+  "dosya": "paketler/TrendyolFatura_1.8.1.zip",
+  "sha256": "ac4540c61507c87290bc8fb712a97b8e4918ccdff546b1cac51549cbd1ea5daf",
+  "imza": "Mqs3TDQ2p+GqvBqPOyf17Er+KvrBuXJMtcsFZAKfqRbK9dERWZaDWp6eIDGg02YmyvrxO/qhaT2cowGrzU7bAQ=="
 }
