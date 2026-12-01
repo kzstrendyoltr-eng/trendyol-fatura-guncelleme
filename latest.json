@@ -1,7 +1,7 @@
 {
-  "surum": "1.8.2",
-  "notlar": "Düzeltme: GİB listesinde bulunamayan taslak artık silindi sayılmaz; sipariş yanlışlıkla yeniden faturasız olmaz. Yeni: Kâr-Zarar sayfası 01.12.2026'dan itibaren satış, iade ve adetleri gösterir. Maliyet ve Trendyol kesintileri henüz olmadığı için kâr hesaplanmaz.",
-  "dosya": "paketler/TrendyolFatura_1.8.2.zip",
-  "sha256": "a9e5003ede8139a4ccb237cffea9388ebe980f38ad1e55877a5d863309ce0d85",
-  "imza": "2FcsKMoFfJFzwH3pP2SGnWIpDIW34KOjD0CUQiqcGu9dbWNqsaeLELCo8Mq3706PeyPtfQQpabif5tJJK2/RCg=="
+  "surum": "1.8.3",
+  "notlar": "Düzeltme: GİB yoğunken girişte bekleme süresi 30 saniyeden 180 saniyeye çıkarıldı.",
+  "dosya": "paketler/TrendyolFatura_1.8.3.zip",
+  "sha256": "1923254193458309f88badb2a85042b9c8e9a5c00e241c933ed80a988767929f",
+  "imza": "aaxkJHyXR736quKQEba/+dLk0MJWVKQWewHVJBwuVumx5/LEREz4DcWTbVv6DzKfvfwM47ggw2m16qg+dIRcCg=="
 }
