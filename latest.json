@@ -1,7 +1,7 @@
 {
-  "surum": "1.8.3",
-  "notlar": "Düzeltme: GİB yoğunken girişte bekleme süresi 30 saniyeden 180 saniyeye çıkarıldı.",
-  "dosya": "paketler/TrendyolFatura_1.8.3.zip",
-  "sha256": "1923254193458309f88badb2a85042b9c8e9a5c00e241c933ed80a988767929f",
-  "imza": "aaxkJHyXR736quKQEba/+dLk0MJWVKQWewHVJBwuVumx5/LEREz4DcWTbVv6DzKfvfwM47ggw2m16qg+dIRcCg=="
+  "surum": "1.8.4",
+  "notlar": "İptal edilen siparişin taslağı onaylanmaz, iade aşamasında ayrıca onay istenir; Hepsini seç bunları almaz. GİB beklerken geçen süre görünür. Bilgilerim'de kaydetmeden çıkarken sorulur. Kâr-Zarar'a dönem, arama, sıralama ve toplam eklendi. Ekran düzeltmeleri.",
+  "dosya": "paketler/TrendyolFatura_1.8.4.zip",
+  "sha256": "2b979ca8ea9f89c7ed1049df0c3a98bbcc1cc95521d6272919a6376bdea05d22",
+  "imza": "XETt2ALqotCNnXrlPus1IqUg7SMbX9mgE7M3x037SAQd4f6Wp5bJ9FR6/0b1HNAKXsD3h76TEe+S70tInYxnDw=="
 }
