@@ -1,7 +1,7 @@
 {
-  "surum": "1.11.0",
-  "notlar": "Kâr-Zarar sayfasına Sağlama eklendi: Trendyol kayıtları siparişlerle, komisyon ve kargo faturalarıyla ve Trendyol ödemeleriyle karşılaştırılır. Sipariş numarasıyla o siparişin tüm Trendyol kayıtları görülebilir. Ayın kayıtlarını yeniden alın (ödemelerin kayıtları da alınacağı için birkaç dakika sürebilir).",
-  "dosya": "paketler/TrendyolFatura_1.11.0.zip",
-  "sha256": "c753cdfab9d4978ed4944023f15f98634d8f612b69612e4d331b9dde7ac98f55",
-  "imza": "w5jga7Ik+Ig3XhGX+j6Qlfz6O0m4t7dVbPPsV8sRicL8V3kIaRr8JrCuHysJhOwQhtDJd6qEqRJAJA2OQe0zAA=="
+  "surum": "1.12.0",
+  "notlar": "Yeni Alışlar sayfası: ürünleri Trendyol'dan alın, tedarikçi ekleyin, ürün bazında başlangıç fiyatı ve alış kayıtları girin. Program ortalama maliyeti hesaplar; Kâr-Zarar sayfasında birim maliyet görünür.",
+  "dosya": "paketler/TrendyolFatura_1.12.0.zip",
+  "sha256": "b3e9b7943ff4f03f9b2a369e4262eb0527d304e2ad8e2228ccc792f0590aefd6",
+  "imza": "nYF5QXed0tUkzVadLLpbJKcCBDacK4Dffdj37Rn0DbxXMNxp5l99Jm3nkajT7FIIISmzGd04yBoaVVT1p1gpDA=="
 }
