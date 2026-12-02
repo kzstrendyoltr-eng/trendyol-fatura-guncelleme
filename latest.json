@@ -1,7 +1,7 @@
 {
-  "surum": "1.9.0",
-  "notlar": "Lisans: program artık bilgisayara özel lisans anahtarıyla açılır. Anahtar bir kez girilir, sonraki güncellemelerde sorulmaz.",
-  "dosya": "paketler/TrendyolFatura_1.9.0.zip",
-  "sha256": "e18d83be3b7ac8b5713b9de9fe213211b2767365f3900d25bbf0db8fbf872920",
-  "imza": "LgVz1YQMjssbK39u0RzNCb7Ani25YIxnNd+XxKa5bnRaRZpsKf1MGNjGO4jAjO1EGVa6KIY9pNcGem7RYgUUDg=="
+  "surum": "1.10.0",
+  "notlar": "Kâr-Zarar sayfasına Trendyol finans kayıtları eklendi: ay seçip satış, iade, komisyon, kargo faturası, hizmet bedeli, stopaj ve ödeme kayıtlarını Trendyol'dan alabilirsiniz (yalnızca okunur, Trendyol'da hiçbir şey değişmez).",
+  "dosya": "paketler/TrendyolFatura_1.10.0.zip",
+  "sha256": "d79126ede811727486c9a04b2685bf0037b1c481b3934e088683e0af11f522d5",
+  "imza": "PDD16xMtR2HnNV9hMGzYEx1T2SR9hTgdHq21PNIUrkjydJWwvLPnkDB2TSFFC7Al/fNRkkJd1eDNm1ONrbkgBg=="
 }
