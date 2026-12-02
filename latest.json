@@ -1,7 +1,7 @@
 {
-  "surum": "1.8.4",
-  "notlar": "İptal edilen siparişin taslağı onaylanmaz, iade aşamasında ayrıca onay istenir; Hepsini seç bunları almaz. GİB beklerken geçen süre görünür. Bilgilerim'de kaydetmeden çıkarken sorulur. Kâr-Zarar'a dönem, arama, sıralama ve toplam eklendi. Ekran düzeltmeleri.",
-  "dosya": "paketler/TrendyolFatura_1.8.4.zip",
-  "sha256": "2b979ca8ea9f89c7ed1049df0c3a98bbcc1cc95521d6272919a6376bdea05d22",
-  "imza": "XETt2ALqotCNnXrlPus1IqUg7SMbX9mgE7M3x037SAQd4f6Wp5bJ9FR6/0b1HNAKXsD3h76TEe+S70tInYxnDw=="
+  "surum": "1.9.0",
+  "notlar": "Lisans: program artık bilgisayara özel lisans anahtarıyla açılır. Anahtar bir kez girilir, sonraki güncellemelerde sorulmaz.",
+  "dosya": "paketler/TrendyolFatura_1.9.0.zip",
+  "sha256": "e18d83be3b7ac8b5713b9de9fe213211b2767365f3900d25bbf0db8fbf872920",
+  "imza": "LgVz1YQMjssbK39u0RzNCb7Ani25YIxnNd+XxKa5bnRaRZpsKf1MGNjGO4jAjO1EGVa6KIY9pNcGem7RYgUUDg=="
 }
