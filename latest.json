@@ -1,7 +1,7 @@
 {
-  "surum": "1.12.0",
-  "notlar": "Yeni Alışlar sayfası: ürünleri Trendyol'dan alın, tedarikçi ekleyin, ürün bazında başlangıç fiyatı ve alış kayıtları girin. Program ortalama maliyeti hesaplar; Kâr-Zarar sayfasında birim maliyet görünür.",
-  "dosya": "paketler/TrendyolFatura_1.12.0.zip",
-  "sha256": "b3e9b7943ff4f03f9b2a369e4262eb0527d304e2ad8e2228ccc792f0590aefd6",
-  "imza": "nYF5QXed0tUkzVadLLpbJKcCBDacK4Dffdj37Rn0DbxXMNxp5l99Jm3nkajT7FIIISmzGd04yBoaVVT1p1gpDA=="
+  "surum": "1.13.0",
+  "notlar": "Alışlar sayfasına 'Excel'e aktar' ve 'Excel'den yükle' eklendi: maliyetleri, alışları ve tedarikçileri başka bilgisayara taşıyabilirsiniz. Yüklemeden önce neyin ekleneceği gösterilir; hiçbir kayıt silinmez.",
+  "dosya": "paketler/TrendyolFatura_1.13.0.zip",
+  "sha256": "fa74cd598b48d60bf58459bc9d81e5ba339ca899e00c8a3ca277d835b44f4854",
+  "imza": "xHwJn0AAwXMHT3u6/hQNc8hbUxf+u0lj4uSnjEx7/7jHli4IAQuAqk0flPbfxGjbXREe15NeKxGKNB7RbhMdCw=="
 }
