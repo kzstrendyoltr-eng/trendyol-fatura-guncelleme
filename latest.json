@@ -1,7 +1,7 @@
 {
-  "surum": "1.13.0",
-  "notlar": "Alışlar sayfasına 'Excel'e aktar' ve 'Excel'den yükle' eklendi: maliyetleri, alışları ve tedarikçileri başka bilgisayara taşıyabilirsiniz. Yüklemeden önce neyin ekleneceği gösterilir; hiçbir kayıt silinmez.",
-  "dosya": "paketler/TrendyolFatura_1.13.0.zip",
-  "sha256": "fa74cd598b48d60bf58459bc9d81e5ba339ca899e00c8a3ca277d835b44f4854",
-  "imza": "xHwJn0AAwXMHT3u6/hQNc8hbUxf+u0lj4uSnjEx7/7jHli4IAQuAqk0flPbfxGjbXREe15NeKxGKNB7RbhMdCw=="
+  "surum": "1.14.0",
+  "notlar": "Kâr-Zarar sayfası tamamlandı: net kâr; günlere, ürünlere ve siparişlere göre kâr. Trendyol kaydı gelmemiş kalemler tahmini gösterilir, kayıt gelince kesinleşir. Kargo, hizmet bedeli ve günlük reklam bütçesi Tarifeler bölümünden tarihli olarak girilir.",
+  "dosya": "paketler/TrendyolFatura_1.14.0.zip",
+  "sha256": "0a552e2153d5130ef52740655b7e28c298119fe1149fdb9dbb609c93dc1f7be3",
+  "imza": "oEHeGgzqBkhkJ/qs91kQZdD7sNyCPEaP7eCYCH/MzBgDNGtLZ6OnTKZJ8ZsaGcZgf22DnwOJm2QKXAQNb/suAg=="
 }
