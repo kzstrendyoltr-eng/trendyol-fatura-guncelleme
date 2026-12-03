@@ -1,7 +1,7 @@
 {
-  "surum": "1.14.0",
-  "notlar": "Kâr-Zarar sayfası tamamlandı: net kâr; günlere, ürünlere ve siparişlere göre kâr. Trendyol kaydı gelmemiş kalemler tahmini gösterilir, kayıt gelince kesinleşir. Kargo, hizmet bedeli ve günlük reklam bütçesi Tarifeler bölümünden tarihli olarak girilir.",
-  "dosya": "paketler/TrendyolFatura_1.14.0.zip",
-  "sha256": "0a552e2153d5130ef52740655b7e28c298119fe1149fdb9dbb609c93dc1f7be3",
-  "imza": "oEHeGgzqBkhkJ/qs91kQZdD7sNyCPEaP7eCYCH/MzBgDNGtLZ6OnTKZJ8ZsaGcZgf22DnwOJm2QKXAQNb/suAg=="
+  "surum": "1.15.0",
+  "notlar": "Yeni menü: Bugün, Siparişler, Kâr-Zarar ve Ayarlar. Bugün ekranında yeni siparişler program açıkken kendiliğinden gelir (sesli uyarı). Siparişler sayfasından Toplanıyor'a alma, kargo etiketi ve toplama listesi basma.",
+  "dosya": "paketler/TrendyolFatura_1.15.0.zip",
+  "sha256": "5f213aa98d5fca94f701d5838eb42c2c026092519fd9af5aae6d5fa852a812e0",
+  "imza": "njQc2Dar16ZVwYlhHAHRRYoBNaQiph8AYhBiHdZf1Inj5Xi0tPTmBzQcWiiVg4buYr81oI29KjpZsQ9zYF2QCQ=="
 }
