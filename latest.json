@@ -1,7 +1,7 @@
 {
-  "surum": "1.17.0",
-  "notlar": "Kâr-Zarar: Trendyol komisyon tarifesi Excel'i. Panelden indirdiğiniz komisyon tarifesi dosyası İndirilenler klasöründen kendiliğinden alınır; komisyon tahmini o haftanın tarifesine göre yapılır. Tarifeler sekmesinde haftalık tarifeler görünür.",
-  "dosya": "paketler/TrendyolFatura_1.17.0.zip",
-  "sha256": "58584bed0dbd92ca576a1e0efbf55286b56070925c85fc841256174ce09410e0",
-  "imza": "7NzpGv5oMDbHLFvvoleNbRSroxMQWJXiL+bYvb5C2Rlt661ClJFV/LJov15jUTz5NsGKTTueUeUfXoCUCNV9AA=="
+  "surum": "1.17.1",
+  "notlar": "Kâr-Zarar: teslim aldıktan sonra iade edilen siparişler artık iade sayılıyor; kısmi iadede yalnızca iade edilen ürünler düşülüyor.",
+  "dosya": "paketler/TrendyolFatura_1.17.1.zip",
+  "sha256": "9e9419dbd9ddb012d22ae5f21fad3fdb80af2bfdf525fdb73e86f3da1d695e40",
+  "imza": "sq2aIX6/EnrRJR6XElpNy4Hbp6QM50tqxDkV3bG1GMOHLPf8f7ZfaLTanKZeW+7D1N2MYLaOSxvnyfjBUGHbDA=="
 }
