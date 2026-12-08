@@ -1,7 +1,7 @@
 {
-  "surum": "1.16.0",
-  "notlar": "Kâr-Zarar: komisyon tarifesi (birim fiyata göre oran), iade ve teslim edilemeyen siparişlerde dönüş kargosu, Özet'te tahmini KDV durumu.",
-  "dosya": "paketler/TrendyolFatura_1.16.0.zip",
-  "sha256": "8c570f6da56fec916642ece071db3fe2132f89baa3b36e6f977dca2df6f73085",
-  "imza": "3v+4PR42joY5tGK6y5tHy/uR0MlrKkBfNB03owUC9k0Z61kQkSGjbML2vvfTPAeGY3QOSZ975Lq16lu8TNPPDw=="
+  "surum": "1.16.1",
+  "notlar": "Kurumsal (vergi numaralı) siparişlere de otomatik fatura kesilir. Vergi dairesi ya da unvan eksikse sipariş elle kesilmek üzere bırakılır.",
+  "dosya": "paketler/TrendyolFatura_1.16.1.zip",
+  "sha256": "419e32db615c1973df8e595006b8ad0b326c40cbdb2d05819b9031558ddbfd3c",
+  "imza": "AmKTCzDgmFvLBPuEE1KgVOI+U5jeLwiGj2l0STzIsQe8VoaooM68XEWZezeDBq9bqRnIXSvBXMvBYBaIkbx1Cw=="
 }
