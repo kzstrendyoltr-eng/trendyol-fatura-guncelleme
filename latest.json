@@ -1,7 +1,7 @@
 {
-  "surum": "1.18.0",
-  "notlar": "Yeni görünüm: Trendyol Partner tarzı turuncu renkler. Tarifeler sayfasında Trendyol komisyon tarifeleri en üstte; kargo, hizmet bedeli ve reklam altta yan yana.",
-  "dosya": "paketler/TrendyolFatura_1.18.0.zip",
-  "sha256": "0230a6426e0dfba1dcdac14f539331b86689a7de45f734be823a5fd2ce7f701d",
-  "imza": "ShNNIyxhxMwQb8pPfQ7lDmmBbJTTc/8100cU/ioBBHatK6OaoJv2dnOT5qpZ0JUoGRVKqdidG5xlfo1WmTfeDw=="
+  "surum": "1.18.1",
+  "notlar": "Siparişler sayfasında (Tümü) seçilen dönem için Sipariş, İptal, İade ve Teslim edilemedi sayıları. İade sayısı Trendyol iade taleplerinden okunur; müşterinin geri çektiği talep sayılmaz.",
+  "dosya": "paketler/TrendyolFatura_1.18.1.zip",
+  "sha256": "c704387862694e99917a94bb6e0ed24c81a5dc4ae9277c69c83881a33d5ec6e6",
+  "imza": "m4OdCreA2hU2DR63haHkg5p5KbRuxone3WgXSrbiL+QhafpVXMNn0lDDjSZ5AQNT4CR729+usijhKK9fJ5S8BQ=="
 }
