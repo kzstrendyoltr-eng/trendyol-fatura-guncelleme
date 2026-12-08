@@ -1,7 +1,7 @@
 {
-  "surum": "1.17.1",
-  "notlar": "Kâr-Zarar: teslim aldıktan sonra iade edilen siparişler artık iade sayılıyor; kısmi iadede yalnızca iade edilen ürünler düşülüyor.",
-  "dosya": "paketler/TrendyolFatura_1.17.1.zip",
-  "sha256": "9e9419dbd9ddb012d22ae5f21fad3fdb80af2bfdf525fdb73e86f3da1d695e40",
-  "imza": "sq2aIX6/EnrRJR6XElpNy4Hbp6QM50tqxDkV3bG1GMOHLPf8f7ZfaLTanKZeW+7D1N2MYLaOSxvnyfjBUGHbDA=="
+  "surum": "1.17.2",
+  "notlar": "Bugün sayfası kaldırıldı; program Siparişler sayfasıyla açılır. Yeni sipariş bildirimi ve ses düğmesi Siparişler sayfasında.",
+  "dosya": "paketler/TrendyolFatura_1.17.2.zip",
+  "sha256": "4da166b6b94f6a47bc5755b1386931254205848ab0b9064ad9dcb0f649cba7e2",
+  "imza": "4q4gUXVOxFetip1pJAT65xDaAOrj82D7eosLaBIbeXHs0n03NUAUgQe/T8NHtyR1j3HB9W5meziqiJqkD9e+Ag=="
 }
