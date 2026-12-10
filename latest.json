@@ -1,7 +1,7 @@
 {
-  "surum": "1.19.0",
-  "notlar": "Kâr-Zarar'a Tedarikçiler sayfası eklendi: her tedarikçi için ürün fiyatları. Özet'teki siparişlerde müşteri adı görünür, her siparişe tedarikçi seçilebilir; maliyet seçilen tedarikçinin fiyatından hesaplanır.",
-  "dosya": "paketler/TrendyolFatura_1.19.0.zip",
-  "sha256": "f87599a8547167559bef031d8a1db7ccd6e00b9ed6432dac521dad95eaad92e3",
-  "imza": "rWr8I2zRiE5+CZhM8Sum71u0wFx9aBSEpB2vR5ipd0Plg0czvk4YMPzua4NFF5/LL8PtB7rp4LL7+dU5GDvxBQ=="
+  "surum": "1.19.1",
+  "notlar": "Excel'e aktar / Excel'den yükle artık tedarikçi fiyatlarını ve siparişlere seçilen tedarikçileri de taşır. İki bilgisayar arasında bu bilgiler de aktarılabilir.",
+  "dosya": "paketler/TrendyolFatura_1.19.1.zip",
+  "sha256": "ad5baf7544a069d025b4f901189d0c9eb2c4d2630177e1517e79689f7aecb956",
+  "imza": "mgv1ba38qdOj/OrWzmwVycCZw0N3Qt+9c1kSmGvry8fIqGHuKu8niD+HeWP/dJwud4ZfOGlJ5pJRf4DM57mjDg=="
 }
