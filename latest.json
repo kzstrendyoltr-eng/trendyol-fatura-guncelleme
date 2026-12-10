@@ -1,7 +1,7 @@
 {
-  "surum": "1.19.1",
-  "notlar": "Excel'e aktar / Excel'den yükle artık tedarikçi fiyatlarını ve siparişlere seçilen tedarikçileri de taşır. İki bilgisayar arasında bu bilgiler de aktarılabilir.",
-  "dosya": "paketler/TrendyolFatura_1.19.1.zip",
-  "sha256": "ad5baf7544a069d025b4f901189d0c9eb2c4d2630177e1517e79689f7aecb956",
-  "imza": "mgv1ba38qdOj/OrWzmwVycCZw0N3Qt+9c1kSmGvry8fIqGHuKu8niD+HeWP/dJwud4ZfOGlJ5pJRf4DM57mjDg=="
+  "surum": "1.19.2",
+  "notlar": "Kâr-Zarar: Tedarikçiler sayfasında varsayılan tedarikçi seçilebilir. Tedarikçi seçilmemiş siparişlerin maliyeti varsayılan tedarikçiden gelir; istediğiniz siparişte farklı tedarikçi seçebilirsiniz.",
+  "dosya": "paketler/TrendyolFatura_1.19.2.zip",
+  "sha256": "e8761d7260ddd76ae079984c91e70b2c3fe79aae098898f9fa5bee4bb55c9c19",
+  "imza": "zYqCtCvRCEhpOvowJzeZdP1OK4hTsXjKvcT/4M1DonvM4uvF1Uzt8mYFzWuMGi/iXkt6qsxbaplsRjIyIzy6Ag=="
 }
