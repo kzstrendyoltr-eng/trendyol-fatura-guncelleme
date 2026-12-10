@@ -1,7 +1,7 @@
 {
-  "surum": "1.18.2",
-  "notlar": "Yeni siparişler artık her dakika kontrol ediliyor.",
-  "dosya": "paketler/TrendyolFatura_1.18.2.zip",
-  "sha256": "132c55c3ac658d2ae51f8009fff8be18fa77d8af514634dbb59232af73d22ffe",
-  "imza": "g88OHcyYXtivhkvyP0O4YAgEDHg7mIpiN9b3OyonQbrXILZD3AR4woR0WQ94RJeQxxpSUJHcW3zqS5kou16pBg=="
+  "surum": "1.18.3",
+  "notlar": "Sipariş saatleri 3 saat ileri görünüyordu, düzeltildi. Gece 21:00-24:00 arasındaki siparişler artık doğru günde görünür ve faturaya doğru sipariş tarihi yazılır.",
+  "dosya": "paketler/TrendyolFatura_1.18.3.zip",
+  "sha256": "4f9f4c7e5713b51f49068accd02b473bb9614197c28e0c4482d20bc7f209c8ba",
+  "imza": "cLpxzYnbW5WuAAUljAmcWSjVohSUN3ZQf5Vr8mjldXTzBd0b/Sar17n6Q8aHrDYd4qfHhjFWRmaMW0SEKuwxCQ=="
 }
