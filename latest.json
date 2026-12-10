@@ -1,7 +1,7 @@
 {
-  "surum": "1.18.3",
-  "notlar": "Sipariş saatleri 3 saat ileri görünüyordu, düzeltildi. Gece 21:00-24:00 arasındaki siparişler artık doğru günde görünür ve faturaya doğru sipariş tarihi yazılır.",
-  "dosya": "paketler/TrendyolFatura_1.18.3.zip",
-  "sha256": "4f9f4c7e5713b51f49068accd02b473bb9614197c28e0c4482d20bc7f209c8ba",
-  "imza": "cLpxzYnbW5WuAAUljAmcWSjVohSUN3ZQf5Vr8mjldXTzBd0b/Sar17n6Q8aHrDYd4qfHhjFWRmaMW0SEKuwxCQ=="
+  "surum": "1.19.0",
+  "notlar": "Kâr-Zarar'a Tedarikçiler sayfası eklendi: her tedarikçi için ürün fiyatları. Özet'teki siparişlerde müşteri adı görünür, her siparişe tedarikçi seçilebilir; maliyet seçilen tedarikçinin fiyatından hesaplanır.",
+  "dosya": "paketler/TrendyolFatura_1.19.0.zip",
+  "sha256": "f87599a8547167559bef031d8a1db7ccd6e00b9ed6432dac521dad95eaad92e3",
+  "imza": "rWr8I2zRiE5+CZhM8Sum71u0wFx9aBSEpB2vR5ipd0Plg0czvk4YMPzua4NFF5/LL8PtB7rp4LL7+dU5GDvxBQ=="
 }
