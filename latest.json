@@ -1,7 +1,7 @@
 {
-  "surum": "1.19.2",
-  "notlar": "Kâr-Zarar: Tedarikçiler sayfasında varsayılan tedarikçi seçilebilir. Tedarikçi seçilmemiş siparişlerin maliyeti varsayılan tedarikçiden gelir; istediğiniz siparişte farklı tedarikçi seçebilirsiniz.",
-  "dosya": "paketler/TrendyolFatura_1.19.2.zip",
-  "sha256": "e8761d7260ddd76ae079984c91e70b2c3fe79aae098898f9fa5bee4bb55c9c19",
-  "imza": "zYqCtCvRCEhpOvowJzeZdP1OK4hTsXjKvcT/4M1DonvM4uvF1Uzt8mYFzWuMGi/iXkt6qsxbaplsRjIyIzy6Ag=="
+  "surum": "1.20.0",
+  "notlar": "Kâr-Zarar: tedarikçi artık ürün bazında seçiliyor (Özet > Ürünler). Özet'te Günler, Ürünler ve Siparişler başlığa tıklayınca açılıp kapanıyor. Alışlar sayfasında Alış ekle formu kaldırıldı, Tedarikçiler bölümü üste alındı.",
+  "dosya": "paketler/TrendyolFatura_1.20.0.zip",
+  "sha256": "c15abbf05bc37134641acc9c9180ac4fed1825f845f7967524846d695283b69f",
+  "imza": "py0Ltc1rpMHeOJ7YlfW9ciZ8GW8JXZXzTkFcvRVPcDnxIJcTr5e6S0t3MYjvr2KTBMrkA6zx4TrhlyqJhbKVBw=="
 }
