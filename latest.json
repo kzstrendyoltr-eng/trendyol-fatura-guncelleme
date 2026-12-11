@@ -1,7 +1,7 @@
 {
-  "surum": "1.20.0",
-  "notlar": "Kâr-Zarar: tedarikçi artık ürün bazında seçiliyor (Özet > Ürünler). Özet'te Günler, Ürünler ve Siparişler başlığa tıklayınca açılıp kapanıyor. Alışlar sayfasında Alış ekle formu kaldırıldı, Tedarikçiler bölümü üste alındı.",
-  "dosya": "paketler/TrendyolFatura_1.20.0.zip",
-  "sha256": "c15abbf05bc37134641acc9c9180ac4fed1825f845f7967524846d695283b69f",
-  "imza": "py0Ltc1rpMHeOJ7YlfW9ciZ8GW8JXZXzTkFcvRVPcDnxIJcTr5e6S0t3MYjvr2KTBMrkA6zx4TrhlyqJhbKVBw=="
+  "surum": "1.21.0",
+  "notlar": "Tedarikçi artık Siparişler > Hazırlanıyor'da her ürün satırının yanından seçiliyor. Seçilmemiş eski siparişler varsayılan tedarikçiyle hesaplanır; istenirse Kâr-Zarar > Özet > Siparişler'den tek tek değiştirilir. Kâr-Zarar Özet'teki ürün bazlı seçim kaldırıldı.",
+  "dosya": "paketler/TrendyolFatura_1.21.0.zip",
+  "sha256": "0c55670d43f00f3b98b3867bf2be89387e807e852512ff8b30aff8f837f4fdfd",
+  "imza": "RSvsPGm6bhP7Zv/O4BqFW5CrcYKJVZRQ+4As6pbtnCofiPwC7p+fIsksARvUJNJrfsErdzRhv1g8KENOJGOPAQ=="
 }
