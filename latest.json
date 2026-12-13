@@ -1,7 +1,7 @@
 {
-  "surum": "1.22.0",
-  "notlar": "Tedarikçiler sayfasında fiyat, geçerli olduğu tarihle girilebilir; her sipariş kendi tarihindeki fiyatla hesaplanır. Fiyat geçmişi görünür, tek tek silinebilir.",
-  "dosya": "paketler/TrendyolFatura_1.22.0.zip",
-  "sha256": "b59da5d578a1090544a956f53ed3cc1591b6e60e1b673b21c68e54f960cf41f4",
-  "imza": "H7Bj7YXJyQ9eaTATF6/RsZFYJ66CS4bufOFQnVTiT21Kp3+65Z/orZMINgqZLNedUAucsw47cArbxw3hz9v6Cw=="
+  "surum": "1.23.0",
+  "notlar": "Kâr-Zarar Özet'te dönem seçimi: Bugün, Bu ay, Tümü ve başlangıç-bitiş tarihiyle aralık.",
+  "dosya": "paketler/TrendyolFatura_1.23.0.zip",
+  "sha256": "309e0c89035d94895676070f39868cd556eef9027b945ee1450235dc81dcbc76",
+  "imza": "Vi4POyRkQhhlDPucRR38jaBtWuDTcCs+iXk6XdylFwsJkORfSwvwIksFB5V0qAY4Db4qtXISw9rUpl2sNxIyAg=="
 }
