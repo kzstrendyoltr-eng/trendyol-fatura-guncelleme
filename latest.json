@@ -1,7 +1,7 @@
 {
-  "surum": "1.24.0",
-  "notlar": "Kâr-Zarar Özet'te Tümü artık programdaki en eski siparişten başlar; eski tarih aralıkları da seçilebilir.",
-  "dosya": "paketler/TrendyolFatura_1.24.0.zip",
-  "sha256": "c26c179be52d482af190b1b722c64e4cc7cb88cd510d764e285ee696adb164a8",
-  "imza": "AxAvF3bQ5cqdJaGnMWWS58iIEPVaSPNLhN61KHPqxWww4gohIthXaAvWDGhKc/oUWhLUX4r7dBFJsI/SUZfUAw=="
+  "surum": "1.24.1",
+  "notlar": "Yeni sürümler yayınlanınca program içinden beklemeden görünür.",
+  "dosya": "paketler/TrendyolFatura_1.24.1.zip",
+  "sha256": "0d447d6edfd7a044e99ae2c164d660086a694f979dc981f1a43c5d11709932c1",
+  "imza": "wXrVCQLIh45FcEz0LCjBj9nW4lTIqU26xKePJZ2HxcJNzbARBh3nTFoVDZo9uCsotYRVoVht2g22+FplZ4MODw=="
 }
