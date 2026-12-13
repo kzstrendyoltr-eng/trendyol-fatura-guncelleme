@@ -1,7 +1,7 @@
 {
-  "surum": "1.24.1",
+  "surum": "1.24.2",
   "notlar": "Yeni sürümler yayınlanınca program içinden beklemeden görünür.",
-  "dosya": "paketler/TrendyolFatura_1.24.1.zip",
-  "sha256": "0d447d6edfd7a044e99ae2c164d660086a694f979dc981f1a43c5d11709932c1",
-  "imza": "wXrVCQLIh45FcEz0LCjBj9nW4lTIqU26xKePJZ2HxcJNzbARBh3nTFoVDZo9uCsotYRVoVht2g22+FplZ4MODw=="
+  "dosya": "paketler/TrendyolFatura_1.24.2.zip",
+  "sha256": "b25249f169545d8b189cb0c5dc23977f5a7a3029e74e59cb2d7b76b2cb35c078",
+  "imza": "uJDEGDZQVWeexQ5xfpZ2DbOyj+anRysRkfeLe99dVTQ4kKk30H5f3Zhc+5s5doooeqKAZGytjKU2uCW+LIxJBA=="
 }
