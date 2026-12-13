@@ -1,7 +1,7 @@
 {
-  "surum": "1.25.0",
-  "notlar": "Kâr-Zarar yenilendi: Trendyol finans kayıtları kendiliğinden iner; Alışlar sekmesi Ürünler oldu (tedarikçi fiyatları görünür); tedarikçi ekle/sil Tedarikçiler'de; Excel düğmeleri üstte; Özet'te sipariş numarasına tıklayınca Trendyol kayıtları açılır; stopaj KDV kutusunda.",
-  "dosya": "paketler/TrendyolFatura_1.25.0.zip",
-  "sha256": "ba70bedf723dba2c6ab5ad30dcadb584ccbd8994bc3b27ad386a28d0dce46499",
-  "imza": "HfYMniBz0wtLnhWShvuIMBjl+bwPtO32XPaZZ1LsBk+qt4cM4bhWfXrPV6di60EAYXEQ9aUbv1AbIgBZMHTqAQ=="
+  "surum": "1.25.1",
+  "notlar": "Trendyol'da arşivde olan ve hiç satılmamış ürünler Ürünler ve Tedarikçiler listesinde görünmez.",
+  "dosya": "paketler/TrendyolFatura_1.25.1.zip",
+  "sha256": "3aa21cd58fb36b08556272def2631aff15101af700d512f0c4c5b0566390e11f",
+  "imza": "qgJ86c+9JxrnryNeNblELH1dk5E6DekdvxPHV/v9StGuWASVy8MOF4tn98EeVK2KzJ4TPSuToimvm9CHlr3qDQ=="
 }
