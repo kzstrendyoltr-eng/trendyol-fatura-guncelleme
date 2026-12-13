@@ -1,7 +1,7 @@
 {
-  "surum": "1.25.1",
-  "notlar": "Trendyol'da arşivde olan ve hiç satılmamış ürünler Ürünler ve Tedarikçiler listesinde görünmez.",
-  "dosya": "paketler/TrendyolFatura_1.25.1.zip",
-  "sha256": "3aa21cd58fb36b08556272def2631aff15101af700d512f0c4c5b0566390e11f",
-  "imza": "qgJ86c+9JxrnryNeNblELH1dk5E6DekdvxPHV/v9StGuWASVy8MOF4tn98EeVK2KzJ4TPSuToimvm9CHlr3qDQ=="
+  "surum": "1.25.2",
+  "notlar": "Kâr-Zarar Özet'te siparişler 100'erli sayfalarla gösterilir; bütün siparişlere ulaşılabilir.",
+  "dosya": "paketler/TrendyolFatura_1.25.2.zip",
+  "sha256": "5182049bf78ea77cf1b747b40c97622359cd0b67a87b01d00d10698702868247",
+  "imza": "vcWUJt8xsHku01ro29/GdbKKKkl182VLsb6BMaTW5cVmhmjVZLaTY9k86GUVysfyVVIimsw9iu0qgZba6PJ7DQ=="
 }
