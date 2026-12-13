@@ -1,7 +1,7 @@
 {
-  "surum": "1.26.0",
-  "notlar": "Yeni görünüm: solda menü, daha sade ve okunaklı yazılar, sipariş durumları sekme olarak. Üstte Trendyol / Hepsiburada geçişi; Ayarlar'da Hepsiburada bölümü (Hepsiburada siparişleri sonraki sürümde).",
-  "dosya": "paketler/TrendyolFatura_1.26.0.zip",
-  "sha256": "e2862c5a8f040d5d2a57b7376fd37400111744c8830e265867b831c8ed2b2819",
-  "imza": "5+nEOk4UKeVVOXmQ+MGB7GLKUvjNrs6pTNy0Aigao4Xf51vX3sXPb+KWtzCs1q5W+BDMSznqyxDDmoxm4zKdAQ=="
+  "surum": "1.26.1",
+  "notlar": "Excel'den yükle: Trendyol'da birleştirilen ürünler (eski model kodları) artık barkodlarından tanınıp yeni ürüne eşleniyor.",
+  "dosya": "paketler/TrendyolFatura_1.26.1.zip",
+  "sha256": "865646b69863d46aa97cdf5e41f9c49c89b6fa5a152486041124c0dc713966ad",
+  "imza": "QE9T3vAfWzwddAF9D4o8dvA3n8jGMX9r+nOIxcv6BYh0KyZbKwtMzpMIm1ctDezR3NksDsSCB1dY+HoGyQSvBg=="
 }
