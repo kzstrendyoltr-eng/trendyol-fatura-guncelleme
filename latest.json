@@ -1,7 +1,7 @@
 {
-  "surum": "1.23.0",
-  "notlar": "Kâr-Zarar Özet'te dönem seçimi: Bugün, Bu ay, Tümü ve başlangıç-bitiş tarihiyle aralık.",
-  "dosya": "paketler/TrendyolFatura_1.23.0.zip",
-  "sha256": "309e0c89035d94895676070f39868cd556eef9027b945ee1450235dc81dcbc76",
-  "imza": "Vi4POyRkQhhlDPucRR38jaBtWuDTcCs+iXk6XdylFwsJkORfSwvwIksFB5V0qAY4Db4qtXISw9rUpl2sNxIyAg=="
+  "surum": "1.24.0",
+  "notlar": "Kâr-Zarar Özet'te Tümü artık programdaki en eski siparişten başlar; eski tarih aralıkları da seçilebilir.",
+  "dosya": "paketler/TrendyolFatura_1.24.0.zip",
+  "sha256": "c26c179be52d482af190b1b722c64e4cc7cb88cd510d764e285ee696adb164a8",
+  "imza": "AxAvF3bQ5cqdJaGnMWWS58iIEPVaSPNLhN61KHPqxWww4gohIthXaAvWDGhKc/oUWhLUX4r7dBFJsI/SUZfUAw=="
 }
