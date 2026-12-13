@@ -1,7 +1,7 @@
 {
-  "surum": "1.25.2",
-  "notlar": "Kâr-Zarar Özet'te siparişler 100'erli sayfalarla gösterilir; bütün siparişlere ulaşılabilir.",
-  "dosya": "paketler/TrendyolFatura_1.25.2.zip",
-  "sha256": "5182049bf78ea77cf1b747b40c97622359cd0b67a87b01d00d10698702868247",
-  "imza": "vcWUJt8xsHku01ro29/GdbKKKkl182VLsb6BMaTW5cVmhmjVZLaTY9k86GUVysfyVVIimsw9iu0qgZba6PJ7DQ=="
+  "surum": "1.25.3",
+  "notlar": "Excel'e aktar/yükle artık Tarifeler'i de (kargo, hizmet bedeli, reklam, komisyon) taşıyor.",
+  "dosya": "paketler/TrendyolFatura_1.25.3.zip",
+  "sha256": "725926855221d18748f29ea903d5db1bbdc1b8b5f41001aeedc576e1309ed2da",
+  "imza": "q73xIfSYu5Xihv4JM4ZeavRNG9uu1aamdMgXsqW+dzZwjjn/hcwiGq/hA3Gi/cNGq8YwvMTn8MRvKwmH05rfAQ=="
 }
