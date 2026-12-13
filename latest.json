@@ -1,7 +1,7 @@
 {
-  "surum": "1.21.0",
-  "notlar": "Tedarikçi artık Siparişler > Hazırlanıyor'da her ürün satırının yanından seçiliyor. Seçilmemiş eski siparişler varsayılan tedarikçiyle hesaplanır; istenirse Kâr-Zarar > Özet > Siparişler'den tek tek değiştirilir. Kâr-Zarar Özet'teki ürün bazlı seçim kaldırıldı.",
-  "dosya": "paketler/TrendyolFatura_1.21.0.zip",
-  "sha256": "0c55670d43f00f3b98b3867bf2be89387e807e852512ff8b30aff8f837f4fdfd",
-  "imza": "RSvsPGm6bhP7Zv/O4BqFW5CrcYKJVZRQ+4As6pbtnCofiPwC7p+fIsksARvUJNJrfsErdzRhv1g8KENOJGOPAQ=="
+  "surum": "1.22.0",
+  "notlar": "Tedarikçiler sayfasında fiyat, geçerli olduğu tarihle girilebilir; her sipariş kendi tarihindeki fiyatla hesaplanır. Fiyat geçmişi görünür, tek tek silinebilir.",
+  "dosya": "paketler/TrendyolFatura_1.22.0.zip",
+  "sha256": "b59da5d578a1090544a956f53ed3cc1591b6e60e1b673b21c68e54f960cf41f4",
+  "imza": "H7Bj7YXJyQ9eaTATF6/RsZFYJ66CS4bufOFQnVTiT21Kp3+65Z/orZMINgqZLNedUAucsw47cArbxw3hz9v6Cw=="
 }
