@@ -1,7 +1,7 @@
 {
-  "surum": "1.26.1",
-  "notlar": "Excel'den yükle: Trendyol'da birleştirilen ürünler (eski model kodları) artık barkodlarından tanınıp yeni ürüne eşleniyor.",
-  "dosya": "paketler/TrendyolFatura_1.26.1.zip",
-  "sha256": "865646b69863d46aa97cdf5e41f9c49c89b6fa5a152486041124c0dc713966ad",
-  "imza": "QE9T3vAfWzwddAF9D4o8dvA3n8jGMX9r+nOIxcv6BYh0KyZbKwtMzpMIm1ctDezR3NksDsSCB1dY+HoGyQSvBg=="
+  "surum": "1.26.2",
+  "notlar": "Ürünleri Trendyol'dan al: Trendyol'da birleştirilen ürünlerin maliyetleri (başlangıç fiyatı, tedarikçi fiyatları, alışlar) kendiliğinden yeni ürüne taşınır.",
+  "dosya": "paketler/TrendyolFatura_1.26.2.zip",
+  "sha256": "02651b4aa0fb4acfe9d03ba4a1cfa6b4e5045938f8e7b3e121ea6714c322f8cc",
+  "imza": "7sZKc/jw3OsmQDTJ1gvZXVKkrh+7c40YUYiqUfcQEcNBZjUhjYkpdzItWXOvavBz6aXg1C2AZMLa10Icg8hOAA=="
 }
