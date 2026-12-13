@@ -1,7 +1,7 @@
 {
-  "surum": "1.25.3",
-  "notlar": "Excel'e aktar/yükle artık Tarifeler'i de (kargo, hizmet bedeli, reklam, komisyon) taşıyor.",
-  "dosya": "paketler/TrendyolFatura_1.25.3.zip",
-  "sha256": "725926855221d18748f29ea903d5db1bbdc1b8b5f41001aeedc576e1309ed2da",
-  "imza": "q73xIfSYu5Xihv4JM4ZeavRNG9uu1aamdMgXsqW+dzZwjjn/hcwiGq/hA3Gi/cNGq8YwvMTn8MRvKwmH05rfAQ=="
+  "surum": "1.26.0",
+  "notlar": "Yeni görünüm: solda menü, daha sade ve okunaklı yazılar, sipariş durumları sekme olarak. Üstte Trendyol / Hepsiburada geçişi; Ayarlar'da Hepsiburada bölümü (Hepsiburada siparişleri sonraki sürümde).",
+  "dosya": "paketler/TrendyolFatura_1.26.0.zip",
+  "sha256": "e2862c5a8f040d5d2a57b7376fd37400111744c8830e265867b831c8ed2b2819",
+  "imza": "5+nEOk4UKeVVOXmQ+MGB7GLKUvjNrs6pTNy0Aigao4Xf51vX3sXPb+KWtzCs1q5W+BDMSznqyxDDmoxm4zKdAQ=="
 }
