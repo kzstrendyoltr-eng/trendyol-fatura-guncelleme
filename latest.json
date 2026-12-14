@@ -1,7 +1,7 @@
 {
-  "surum": "1.26.3",
-  "notlar": "Trendyol'da birleştirilen ürünlerde geçmiş siparişler, birleşmeden önceki ürünün kendi maliyetiyle hesaplanır; girilmiş maliyetler değişmez.",
-  "dosya": "paketler/TrendyolFatura_1.26.3.zip",
-  "sha256": "5adfe07922f47c64a11b9856d12d0fac7a840bf39f229be0e50b73bad131dd49",
-  "imza": "VYhxW6s2FNlkBEkf7zsN+9eOxWlwursQZByVJknME6zN+s52F0zHJcVxlM2VyjSFtupMRagjg9+ovISfES5LBg=="
+  "surum": "1.27.0",
+  "notlar": "Hepsiburada siparişleri: üstten Hepsiburada'yı seçip Siparişler sayfasında 'Siparişleri al'a basın. Ayarlar > Hepsiburada'da Ortam (Test/Canlı) seçimi eklendi.",
+  "dosya": "paketler/TrendyolFatura_1.27.0.zip",
+  "sha256": "60fca4334edecc12ffdf1abcc2021069ec7db173b7cba34415c1d6bc768bcec7",
+  "imza": "vL5IhpUUlhZxjBbduF27xUDXFYAANmPumUKJ3HoPbamP76E+ekObDDo1E9S+MvxsZN4hffmWzGSdQ4Khgz17AA=="
 }
