@@ -1,7 +1,7 @@
 {
-  "surum": "1.27.1",
-  "notlar": "Trendyol'da sonradan teslim edilen ama programda 'Teslim edilemedi' kalan siparişler Yenile'de düzelir.",
-  "dosya": "paketler/TrendyolFatura_1.27.1.zip",
-  "sha256": "001649980c419238b851628a7fdc6bd360ab45765589b3c7c0c80fde841aca9e",
-  "imza": "wM+yPsfYzI5NrQFWzaojHyDpFrJvDuJRnj9C3C5mabs5jb3GCq1iqOoRvmaVOMOGlFYWTrqzVaCOzA8awxD4Bg=="
+  "surum": "1.27.2",
+  "notlar": "Teslimden sonra iade edilen siparişlerde 'İade edildi' / 'İade talebi var' işareti görünür. Ürünler günde bir kez kendiliğinden Trendyol'dan alınır. Trendyol'un geç yazdığı ödeme kayıtları da alınır.",
+  "dosya": "paketler/TrendyolFatura_1.27.2.zip",
+  "sha256": "2b8df254d613bef11e78e707ca9e44ce8335aa5600634344f7ea40717af03654",
+  "imza": "/zSaZT0nGPy3ykOb/VBU9fvGZrfBpj6GJ0VL46jXKRVBPHH/mVVosJYtvL9K4JAjDpHSoU4OZuEIYJvTaUZxAg=="
 }
