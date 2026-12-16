@@ -1,7 +1,7 @@
 {
-  "surum": "1.27.3",
-  "notlar": "Trendyol'un fatura beklediği 'Teslim edilemedi' ve 'Teslim noktasında' siparişlere de fatura kesilebilir (tek tek seçilir, onayda ayrıca sorulur).",
-  "dosya": "paketler/TrendyolFatura_1.27.3.zip",
-  "sha256": "72f2ea0ef7df75d6947e733435c9ca7d3d0d7f125624b7b99a023f59b75ba27d",
-  "imza": "rSFaHVva+i3DpCM3I+XGQkd4VTZnuiSQq1uy5Ubagqs6rIt1K0Ov4ioHh3n4a1k6diydqk6+v5k4w7Ebm/FZDQ=="
+  "surum": "1.27.4",
+  "notlar": "Güncelleme, arka planda kendiliğinden yapılan Trendyol kayıt indirmesi yüzünden artık engellenmez; bitmesini bekleyip kendisi devam eder.",
+  "dosya": "paketler/TrendyolFatura_1.27.4.zip",
+  "sha256": "96ac3745ebf81ddf0118293bb388a7d467a81c44df995e153507beb58f86a60d",
+  "imza": "5zva4E2700lInurs1dwvXQxOWNhNfizt6OOMSoiUMzBANFcqZowYpBgEqrtH/fFCONLdaIH2E0/WrVBeCEY9Ag=="
 }
