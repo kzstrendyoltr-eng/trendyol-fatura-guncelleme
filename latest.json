@@ -1,7 +1,7 @@
 {
-  "surum": "1.27.5",
-  "notlar": "Mikro ihracat siparişleri işaretlenir (ülke ve müşteri adı görünür); Kâr-Zarar'da bu siparişlerin satışı KDV'siz (%0) hesaplanır. Bu siparişlere fatura şimdilik elle kesilir.",
-  "dosya": "paketler/TrendyolFatura_1.27.5.zip",
-  "sha256": "4367cf8eb403d15adcbc61a3a47084cae807b30e3e23a105dc0c6e1d9faa4a98",
-  "imza": "Esb3Jb2tigfOenFycudtvbhKXJC8ztdVOTsUet4FEij2R/K7BqtPUR18y5S9v9PMCr+Lbd1AtQqpUMoDI8hZCg=="
+  "surum": "1.27.6",
+  "notlar": "Kâr-Zarar'da satış KDV'si Trendyol'un verdiği ürün oranından hesaplanır; sipariş detayında her ürünün KDV oranı görünür.",
+  "dosya": "paketler/TrendyolFatura_1.27.6.zip",
+  "sha256": "b3ade3407646390c2c4ba8fda2a220be3dcc9c1fe6d1987646fa142824a27f4e",
+  "imza": "tAyB5aSN83FoRBT1Ah6BAESHjOF4hGXDoaeRFsL7hvqCtWCoN7KcSpsdER0euQLpg6SsvYqxWans0QWUb5Y4BA=="
 }
