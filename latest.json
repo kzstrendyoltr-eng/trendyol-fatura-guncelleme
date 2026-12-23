@@ -1,7 +1,7 @@
 {
-  "surum": "1.27.4",
-  "notlar": "Güncelleme, arka planda kendiliğinden yapılan Trendyol kayıt indirmesi yüzünden artık engellenmez; bitmesini bekleyip kendisi devam eder.",
-  "dosya": "paketler/TrendyolFatura_1.27.4.zip",
-  "sha256": "96ac3745ebf81ddf0118293bb388a7d467a81c44df995e153507beb58f86a60d",
-  "imza": "5zva4E2700lInurs1dwvXQxOWNhNfizt6OOMSoiUMzBANFcqZowYpBgEqrtH/fFCONLdaIH2E0/WrVBeCEY9Ag=="
+  "surum": "1.27.5",
+  "notlar": "Mikro ihracat siparişleri işaretlenir (ülke ve müşteri adı görünür); Kâr-Zarar'da bu siparişlerin satışı KDV'siz (%0) hesaplanır. Bu siparişlere fatura şimdilik elle kesilir.",
+  "dosya": "paketler/TrendyolFatura_1.27.5.zip",
+  "sha256": "4367cf8eb403d15adcbc61a3a47084cae807b30e3e23a105dc0c6e1d9faa4a98",
+  "imza": "Esb3Jb2tigfOenFycudtvbhKXJC8ztdVOTsUet4FEij2R/K7BqtPUR18y5S9v9PMCr+Lbd1AtQqpUMoDI8hZCg=="
 }
