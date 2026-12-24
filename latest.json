@@ -1,7 +1,7 @@
 {
-  "surum": "1.27.6",
-  "notlar": "Kâr-Zarar'da satış KDV'si Trendyol'un verdiği ürün oranından hesaplanır; sipariş detayında her ürünün KDV oranı görünür.",
-  "dosya": "paketler/TrendyolFatura_1.27.6.zip",
-  "sha256": "b3ade3407646390c2c4ba8fda2a220be3dcc9c1fe6d1987646fa142824a27f4e",
-  "imza": "tAyB5aSN83FoRBT1Ah6BAESHjOF4hGXDoaeRFsL7hvqCtWCoN7KcSpsdER0euQLpg6SsvYqxWans0QWUb5Y4BA=="
+  "surum": "1.27.7",
+  "notlar": "Kâr-Zarar'da sipariş satırındaki ürün adı siparişteki gerçek ad (renk karışıklığı düzeldi); Satış kutusunda KDV dahil tutar da görünür.",
+  "dosya": "paketler/TrendyolFatura_1.27.7.zip",
+  "sha256": "190955f491d91434a839a1df4a4bfea34e08044e589a27b3455e2860c46f1317",
+  "imza": "klaVnb9uI4N/4IIBA8iydEdG1dFim9nfPnlmhv3blJTOoNYp9DmaK4+4CbyPBN41DEjqePmCkx6hUfsr3ptMBw=="
 }
