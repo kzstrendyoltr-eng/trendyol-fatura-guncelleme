@@ -1,7 +1,7 @@
 {
-  "surum": "1.29.3",
-  "notlar": "Hepsiburada test siparişi: kargo firması Hepsiburada'nın kargo listesinden seçilir.",
-  "dosya": "paketler/TrendyolFatura_1.29.3.zip",
-  "sha256": "e5ec6b0d01a948f92f6df1178f3f438e54d134bcd186739ecc03560dd0c0661a",
-  "imza": "ofm4ZybCGUuTxw8cuzyKq2pQ6qpCYh6KH1qf2tvcEN8Z34kvqj57ujM+G1riLnTv0NV4elaVRyW/yDDuCwNODw=="
+  "surum": "1.29.4",
+  "notlar": "Hepsiburada test siparişi düzeltmesi (kargo firması).",
+  "dosya": "paketler/TrendyolFatura_1.29.4.zip",
+  "sha256": "42d55819c2e4ea561f1bb42c836589d96fb57e859978d03ac90bf639d6cf008e",
+  "imza": "8oyoQeCOB7wP2NhtvceSQ60RrL/qUoQ4Crxq4BYu9EIEcunANaB4dPyZt9BKol929KKfGk1lBWd44ctNC7Y1DQ=="
 }
