@@ -1,7 +1,7 @@
 {
-  "surum": "1.28.1",
-  "notlar": "Hepsiburada: giriş Mağaza ID ve şifreyle yapılır; Ayarlar'daki kutunun adı 'User-Agent (entegratör adı)' oldu (Hepsiburada'nın verdiği ad, ör. magazaadi_dev).",
-  "dosya": "paketler/TrendyolFatura_1.28.1.zip",
-  "sha256": "0f531b5a49d06834c66b10755d698dff97e45b20201b747859c9dcac29ec17ba",
-  "imza": "POwVPLP5WkIX/Dhbm3Yu/HwIjdZ52xK/GY7yQGX9au2jiz3r9EE4lqhPmTmcZ3KgsVJUIPYWGqs/8dM9TISBBw=="
+  "surum": "1.29.0",
+  "notlar": "Hepsiburada: test ortamında 'Test siparişi oluştur' düğmesi (canlıya geçiş öncesi Hepsiburada'nın istediği test için).",
+  "dosya": "paketler/TrendyolFatura_1.29.0.zip",
+  "sha256": "8b2b164ac5ca30df78392ae0beb6e611a7dafbfb1450fecd2d4037b5f36c7121",
+  "imza": "VvREL3t/QKS4uSHWOPGvcVcAl3lw+D1NN6KkAv4KNxva1l80eFyv4kTZYhqL3eIdlw7sCrhWkrd1th/m9ZLuBg=="
 }
