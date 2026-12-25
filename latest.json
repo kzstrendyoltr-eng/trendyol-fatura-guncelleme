@@ -1,7 +1,7 @@
 {
-  "surum": "1.29.1",
-  "notlar": "Hepsiburada: hata olduğunda hangi alanın hatalı olduğu ekranda tam görünür.",
-  "dosya": "paketler/TrendyolFatura_1.29.1.zip",
-  "sha256": "6ff3d1d8b94dbecfd7e8a8ae8c45bea7bf14664a0872a131a99217f83f2ce45c",
-  "imza": "waw0fyrxrHltj89QI/f3t6dqj+8EjulanwXlf38wi0JPtmPVsa8PUoX8vCMIHUgGXV3cEN79/PNHpTfd8EMWAg=="
+  "surum": "1.29.2",
+  "notlar": "Hepsiburada test siparişi düzeltmesi.",
+  "dosya": "paketler/TrendyolFatura_1.29.2.zip",
+  "sha256": "730bbedae99bb42e04c2a4bbb5679fe351e875c3be48044649a042cc6971fc68",
+  "imza": "xvdb88YzqcB5uuM9iR96q5Alj7GWrXy1dRQ57ieLwlBFluzfDQVqiXEdjWz2AGuAwTpsJaU92R9mY3IekSqqBA=="
 }
