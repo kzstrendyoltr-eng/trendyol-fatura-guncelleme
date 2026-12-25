@@ -1,7 +1,7 @@
 {
-  "surum": "1.28.0",
-  "notlar": "Mikro ihracat siparişlerine fatura: İstisna tipi, KDV %0, GTİP kodlu; Trendyol'a fatura numarası ve tarihiyle yüklenir. Kâr-Zarar'da mikro ihracat satışları KDV'siz hesaplanır. İlk denemeyi tek siparişle yapın.",
-  "dosya": "paketler/TrendyolFatura_1.28.0.zip",
-  "sha256": "6396585a8f16a969d090d2fbcc9c753d029a325ace36177809f602583da0a878",
-  "imza": "Uyi/v6RwsixBUc1Vsksjm+vJOlhLlugcqdRtw1uK1SDeKDHfZgoT6oDQhkE+cVntwHqhwuoqf7wnNY11XH38Bw=="
+  "surum": "1.28.1",
+  "notlar": "Hepsiburada: giriş Mağaza ID ve şifreyle yapılır; Ayarlar'daki kutunun adı 'User-Agent (entegratör adı)' oldu (Hepsiburada'nın verdiği ad, ör. magazaadi_dev).",
+  "dosya": "paketler/TrendyolFatura_1.28.1.zip",
+  "sha256": "0f531b5a49d06834c66b10755d698dff97e45b20201b747859c9dcac29ec17ba",
+  "imza": "POwVPLP5WkIX/Dhbm3Yu/HwIjdZ52xK/GY7yQGX9au2jiz3r9EE4lqhPmTmcZ3KgsVJUIPYWGqs/8dM9TISBBw=="
 }
