@@ -1,7 +1,7 @@
 {
-  "surum": "1.29.9",
-  "notlar": "Trendyol ve Hepsiburada sipariş sekmeleri ile mağaza geçişi yeni renklerle belirgin düğmeler oldu.",
-  "dosya": "paketler/TrendyolFatura_1.29.9.zip",
-  "sha256": "98d18d9f666c3619c3581f8c4905c7130e2eb26a1e74af24e8b2517522301b30",
-  "imza": "9tojWnYjl6ZR/E9CQMUkTGoobehSeJmBpAteXaa0xGDctmtfMlLEnLPQxBNrz937Ps4rrkkvocpQIQJh9cr4DQ=="
+  "surum": "1.30.0",
+  "notlar": "Masaüstü simgesi yeni Nexus logosu oldu (programı güncelledikten sonra bir kez açınca değişir).",
+  "dosya": "paketler/TrendyolFatura_1.30.0.zip",
+  "sha256": "08e5f8fd3c0b2dba3fbf2d2126088d1a74311ede6d3c355387ac38b0a471deb0",
+  "imza": "Pgf8Ak4dMbJMhfCL0pxbmwq1NbUGuvFRcn3xkGw8+bSsbyilAvEsIpRwe/WtrIL+YNDtXV0D42bDn6U5Qth1BA=="
 }
