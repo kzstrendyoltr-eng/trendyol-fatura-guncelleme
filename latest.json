@@ -1,7 +1,7 @@
 {
-  "surum": "1.29.8",
-  "notlar": "Nexus'a özel yeni renkler ve logo. Sol menüde her sayfanın renkli, kabarık simgesi var.",
-  "dosya": "paketler/TrendyolFatura_1.29.8.zip",
-  "sha256": "ccfd441853f018c67c366df4a0d5ac59045c9b6f6c6be14245be87f0e510e7e9",
-  "imza": "O2gi9rDn0w7tdzHU9DyRyYZouKEHsDbY03LghqId1GGx3lyyH5LTmoR8HUxscUyxeCOvu9GOQ7Z/MOrD/t2xDA=="
+  "surum": "1.29.9",
+  "notlar": "Trendyol ve Hepsiburada sipariş sekmeleri ile mağaza geçişi yeni renklerle belirgin düğmeler oldu.",
+  "dosya": "paketler/TrendyolFatura_1.29.9.zip",
+  "sha256": "98d18d9f666c3619c3581f8c4905c7130e2eb26a1e74af24e8b2517522301b30",
+  "imza": "9tojWnYjl6ZR/E9CQMUkTGoobehSeJmBpAteXaa0xGDctmtfMlLEnLPQxBNrz937Ps4rrkkvocpQIQJh9cr4DQ=="
 }
