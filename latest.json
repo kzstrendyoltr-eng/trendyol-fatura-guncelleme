@@ -1,7 +1,7 @@
 {
-  "surum": "1.29.4",
-  "notlar": "Hepsiburada test siparişi düzeltmesi (kargo firması).",
-  "dosya": "paketler/TrendyolFatura_1.29.4.zip",
-  "sha256": "42d55819c2e4ea561f1bb42c836589d96fb57e859978d03ac90bf639d6cf008e",
-  "imza": "8oyoQeCOB7wP2NhtvceSQ60RrL/qUoQ4Crxq4BYu9EIEcunANaB4dPyZt9BKol929KKfGk1lBWd44ctNC7Y1DQ=="
+  "surum": "1.29.5",
+  "notlar": "Kâr-Zarar Finans: hizmet bedeli sağlamasında iade kargoları artık gönderi sayılmıyor. Finans kayıtlarını alma çok daha hızlı.",
+  "dosya": "paketler/TrendyolFatura_1.29.5.zip",
+  "sha256": "63e94e27aa8c2cd802bde0a7f970efdd39ae8260e5a712b7e5164c705b6cf472",
+  "imza": "G2OZjD0MYxfykDgEr8dUI/FwNaoXJHAyj8I0SsS1E8MA08lfvi5de8D5CFQIlMYTZN2nmXC+YmHzfOLy297MAw=="
 }
