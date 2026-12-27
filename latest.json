@@ -1,7 +1,7 @@
 {
-  "surum": "1.29.7",
-  "notlar": "Kâr-Zarar Özet'teki Özet, Ürünler ve Siparişler sekmeleri belirgin düğmeler oldu.",
-  "dosya": "paketler/TrendyolFatura_1.29.7.zip",
-  "sha256": "900ae2e4dff5ac432b8a507e2f31ccca02225a82a7a084834e1a8c803af2a28e",
-  "imza": "QEYKp6Ml/GdWopdt8LYTlzBJhHd7IesiKp8qMgNjxN929uPU0glSeuzQh7EFLWYE26bvX9RyhsNnadRfWTkaCA=="
+  "surum": "1.29.8",
+  "notlar": "Nexus'a özel yeni renkler ve logo. Sol menüde her sayfanın renkli, kabarık simgesi var.",
+  "dosya": "paketler/TrendyolFatura_1.29.8.zip",
+  "sha256": "ccfd441853f018c67c366df4a0d5ac59045c9b6f6c6be14245be87f0e510e7e9",
+  "imza": "O2gi9rDn0w7tdzHU9DyRyYZouKEHsDbY03LghqId1GGx3lyyH5LTmoR8HUxscUyxeCOvu9GOQ7Z/MOrD/t2xDA=="
 }
