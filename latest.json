@@ -1,7 +1,7 @@
 {
-  "surum": "1.32.1",
-  "notlar": "Rakip Analizi yenilendi: 'Trendyol'u aç' düğmesi ayrı bir tarayıcı penceresinde Trendyol'u açar. Orada arayın, sıralayın; Nexus o sayfadaki ürünleri çift başı fiyat ve 'bu fiyatta kârım' ile kendiliğinden listeler.",
-  "dosya": "paketler/TrendyolFatura_1.32.1.zip",
-  "sha256": "3b53bab2d3af2b3d3bb4dec556d2fc854cd32985f4784ba0dfa023d6e89fee38",
-  "imza": "1eXi1UOIxfFEqCRksLGGqX6B5fSkaWuOcPKgH2DrT78NP78XU0ucJVgmUNuxGkOf1CV8VSN+hKbe39DlI84sBQ=="
+  "surum": "1.32.2",
+  "notlar": "Rakip Analizi: sıralamayı (en düşük fiyat, en çok satan...) Nexus'ta değiştirince Trendyol penceresi de hemen o sıralamaya geçer.",
+  "dosya": "paketler/TrendyolFatura_1.32.2.zip",
+  "sha256": "2a7331ac8a727d97b5eb11a08a89ba8aee61304f450d5c2c3bf982b9d962cea4",
+  "imza": "ISwc2ju6ggMqBDrD3Uw1NsNPCre5c1bAZsMtejMAzPSLfs5wIAi5Iwe4EAhOssiUd4IjWF/P6gzPd+kzvOS+CA=="
 }
