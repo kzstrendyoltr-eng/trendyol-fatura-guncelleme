@@ -1,7 +1,7 @@
 {
-  "surum": "1.31.0",
-  "notlar": "Yeni Nexus logosu: program içinde dönen tesseract, masaüstünde cam küp simgesi. Masaüstü ve Başlat menüsündeki kısayolun adı Nexus oldu.",
-  "dosya": "paketler/TrendyolFatura_1.31.0.zip",
-  "sha256": "bd900fff6d2dc6cf8b12b91a96cdf9ce100602724f80fa807a4d6fd825e7c542",
-  "imza": "scPULM6LydVlqVmLPWzYKbXqqSVlrjVQyNy/O2gEIERc/puvEb/dNHosFXpXD64qM0gQqb2Pjbk2mZECrcNYCA=="
+  "surum": "1.32.0",
+  "notlar": "Yeni: Analiz > Rakip Analizi. Ürününüzü seçip Trendyol'da benzerlerini arayın; en ucuz, çok satan gibi sıralamalar, çift başı fiyat ve rakibin fiyatına inerseniz kârınızın ne kalacağı.",
+  "dosya": "paketler/TrendyolFatura_1.32.0.zip",
+  "sha256": "d7c96cb14b6dfac866282727c09314d02fc0ee199f52e5962db9c2afd4719500",
+  "imza": "4uFE0F0nqFjKRiJKlZHe0CHSfDm4GqXwQsEtIQwtW+5J/en6780zs8OAS1YJLtFvBZ2x2wniPwvj6S+gnOklCQ=="
 }
