@@ -1,7 +1,7 @@
 {
-  "surum": "1.32.0",
-  "notlar": "Yeni: Analiz > Rakip Analizi. Ürününüzü seçip Trendyol'da benzerlerini arayın; en ucuz, çok satan gibi sıralamalar, çift başı fiyat ve rakibin fiyatına inerseniz kârınızın ne kalacağı.",
-  "dosya": "paketler/TrendyolFatura_1.32.0.zip",
-  "sha256": "d7c96cb14b6dfac866282727c09314d02fc0ee199f52e5962db9c2afd4719500",
-  "imza": "4uFE0F0nqFjKRiJKlZHe0CHSfDm4GqXwQsEtIQwtW+5J/en6780zs8OAS1YJLtFvBZ2x2wniPwvj6S+gnOklCQ=="
+  "surum": "1.32.1",
+  "notlar": "Rakip Analizi yenilendi: 'Trendyol'u aç' düğmesi ayrı bir tarayıcı penceresinde Trendyol'u açar. Orada arayın, sıralayın; Nexus o sayfadaki ürünleri çift başı fiyat ve 'bu fiyatta kârım' ile kendiliğinden listeler.",
+  "dosya": "paketler/TrendyolFatura_1.32.1.zip",
+  "sha256": "3b53bab2d3af2b3d3bb4dec556d2fc854cd32985f4784ba0dfa023d6e89fee38",
+  "imza": "1eXi1UOIxfFEqCRksLGGqX6B5fSkaWuOcPKgH2DrT78NP78XU0ucJVgmUNuxGkOf1CV8VSN+hKbe39DlI84sBQ=="
 }
